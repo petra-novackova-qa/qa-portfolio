@@ -64,6 +64,10 @@ Finální testovací běh v Postman Collection Runner dne 1. 12. 2026.
 | Doba testovacího běhu | 5,393 s |
 | Průměrná doba odezvy | 220 ms |
 
+### Výsledky testovacího běhu v Postmanu
+
+![Restful Booker – Test Results](<Snímek obrazovky 2026-12-02 055432.png>)
+
 ## Pozorování
 
 - Při neplatných přihlašovacích údajích API vrací status 200 a chybovou zprávu „Bad credentials“ bez autentizačního tokenu.
