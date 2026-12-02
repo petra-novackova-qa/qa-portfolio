@@ -32,4 +32,12 @@ Snížená přehlednost doručovacích údajů.
 ## Poznámka
 
 Anonymizovaná rekonstrukce nálezu.
-Původní obrazová dokumentace není k dispozici.
+
+## Evidence
+
+Původní dokumentace nalezené chyby v Atlassian Jira
+(ticket BC-90).
+
+Screenshot byl anonymizován pro účely veřejného portfolia.
+
+![BUG-001 – Jira Evidence](BUG-001-Jira-Evidence.png)
