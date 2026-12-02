@@ -22,6 +22,8 @@ Testování kompletního životního cyklu rezervace v Postmanu.
 | Neúspěšné kontroly | 0 |
 | Úspěšnost | 100 % |
 
+[Detail projektu a výsledky testování](API-Testing/Restful-Booker)
+
 [Online API dokumentace](https://petra-novackova-qa.docs.buildwithfern.com)
 
 ## Manuální testování
