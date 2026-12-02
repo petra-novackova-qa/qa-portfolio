@@ -52,4 +52,18 @@ Při opakovaném testování dne 02.12.2026 bylo potvrzeno, že problém přetrv
 
 ## Evidence
 
-Obrazová dokumentace bude doplněna po anonymizaci.
+## Evidence
+
+Anonymizovaná obrazová dokumentace ze dvou
+samostatných testovacích pokusů.
+
+### Zadání čtyřznakového hesla
+
+![Registration Form](BUG-002-Registration-Form.png)
+
+### Potvrzení úspěšné registrace
+
+![Registration Success](BUG-002-Registration-Success.png)
+
+
+
