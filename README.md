@@ -28,9 +28,29 @@ Testování kompletního životního cyklu rezervace v Postmanu.
 
 ## Manuální testování
 
-Testovací scénáře, bug reporty a testovací dokumentace.
+## Manuální testování – E-shop Testing
 
-*Připravuje se.*
+Samostatný praktický QA projekt zaměřený na
+manuální testování reálného produkčního e-shopu.
+
+- Funkční a explorativní testování
+- Pozitivní a negativní testovací scénáře
+- Testování hraničních hodnot
+- UI/UX a použitelnost
+- Testování formulářů a vstupních validací
+- Evidence chyb v Atlassian Jira
+
+### Testovací dokumentace
+
+- [Přehled projektu](Manual-Testing/E-shop-Testing/)
+- [Test Plan](Manual-Testing/E-shop-Testing/Test-Plan.md)
+- [Test Cases](Manual-Testing/E-shop-Testing/Test-Cases/)
+- [Bug Reports](Manual-Testing/E-shop-Testing/Bug-Reports/)
+- [Test Summary Report](Manual-Testing/E-shop-Testing/Test-Summary-Report.md)
+
+Součástí projektu jsou dva vybrané bug reporty
+s anonymizovanou obrazovou dokumentací.
+
 
 ## SQL
 
