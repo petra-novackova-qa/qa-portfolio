@@ -52,11 +52,23 @@ Součástí projektu jsou dva vybrané bug reporty
 s anonymizovanou obrazovou dokumentací.
 
 
-## SQL
+## SQL testování – E-shop Database Testing
 
-SQL dotazy a ověřování dat.
+Praktická ukázka databázového testování v MySQL Workbench
+nad vlastní modelovou databází e-shopu.
 
-*Připravuje se.*
+- Validace správnosti a integrity dat
+- Vyhledávání chybějících a duplicitních údajů
+- Filtrování a propojování databázových tabulek
+- Kontrola finančních výpočtů a plateb
+- Úprava a odstranění záznamů
+- Databázové transakce a ROLLBACK
+
+### Projektová dokumentace
+
+- [Přehled SQL projektu](SQL-Testing/E-shop-Database-Testing/)
+- [Praktické SQL dotazy](SQL-Testing/E-shop-Database-Testing/03_data_validation.sql)
+- [Ukázky výsledků testování](SQL-Testing/E-shop-Database-Testing/Evidence/)
 
 ## Kontakt
 
